@@ -25,7 +25,7 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'block_eportfolio';
-$plugin->release = '0.2.6';
+$plugin->release = '0.2.7';
 $plugin->version = 2026120600;
 $plugin->requires = 2026100500; // Moodle 5.3 Stable.
 $plugin->maturity = MATURITY_STABLE;
